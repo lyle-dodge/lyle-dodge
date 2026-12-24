@@ -6,7 +6,7 @@ The easiest way to reach me is via [LinkedIn](https://linkd.in/lyledodge).
 
 ## Tools
 
-- [Email Tools](https://lyle-dodge.github.io/email-tools/) - extract a list of emails from a blob of text, and then format/manipulate that list
+- [Helpful Email Tools](https://helpfulemail.tools/) - extract a list of emails from a blob of text, and then format/manipulate that list
 - [Wiki](https://github.com/lyle-dodge/lyle-dodge/wiki) - wiki of scripts, links, notes, etc.
 
 ## Artifacts
